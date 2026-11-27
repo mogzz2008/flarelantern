@@ -16,6 +16,7 @@ const TTS = '/workspace/tts-venv/bin/edge-tts';
 const LEAD = OFFICIAL ? 0.28 : 0.2;
 const GAP = OFFICIAL ? 0.18 : 0.12;
 const TAIL = OFFICIAL ? 0.45 : 0.3;
+const FPS = OFFICIAL ? 30 : 60;
 const sh = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 26 }).toString().trim();
 const clipDur = (f) => parseFloat(sh('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]));
 
@@ -88,7 +89,10 @@ await page.addStyleTag({ content: `#vc{position:fixed;left:0;top:0;width:26px;he
 #endcard h1 span{color:#e8a317}
 #endcard p{font:400 24px/1.4 Fraunces,serif;color:#cbb59a;margin:18px auto 0;max-width:26ch}
 #endcard small{display:block;margin-top:26px;font:650 13px "Source Sans 3",sans-serif;color:#8fc9a8;letter-spacing:.14em;text-transform:uppercase}
-@keyframes ecIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}` });
+@keyframes ecIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+#endcard.solid{animation:none !important;opacity:1 !important;transform:none !important}
+.topbar,.topbar *{backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
+.topbar{background:#140e0b !important}` });
 
 await page.evaluate(() => {
   const c = document.createElement('div');
@@ -194,14 +198,21 @@ const h = {
     };
     requestAnimationFrame(step);
   }), sel, offset, ms),
-  endCard: () => page.evaluate(() => {
-    const vc = document.getElementById('vc');
-    if (vc) vc.style.display = 'none';
-    const d = document.createElement('div');
-    d.id = 'endcard';
-    d.innerHTML = '<div><h1>Flare<span>lantern</span></h1><p>See the pattern between your plate and your flares.</p><small>On this device only · Mohammad Hoque · NOURISH Phase 1</small></div>';
-    document.body.appendChild(d);
-  }),
+  endCard: async () => {
+    await page.evaluate(() => {
+      const vc = document.getElementById('vc');
+      if (vc) vc.style.display = 'none';
+      const d = document.createElement('div');
+      d.id = 'endcard';
+      d.innerHTML = '<div><h1>Flare<span>lantern</span></h1><p>See the pattern between your plate and your flares.</p><small>On this device only · Mohammad Hoque · NOURISH Phase 1</small></div>';
+      document.body.appendChild(d);
+    });
+    await sleep(700);
+    await page.evaluate(() => {
+      const d = document.getElementById('endcard');
+      if (d) d.classList.add('solid');
+    });
+  },
 };
 
 const cdp = await page.createCDPSession();
@@ -241,41 +252,59 @@ if (errors.length) {
 }
 console.log(`captured ${frames.length} frames over ${(endTs - scenes[0].start).toFixed(1)}s`);
 
+// Build each clip by zero-order-holding the nearest captured frame onto a
+// constant FPS grid (drop/dup only — never tblend, minterpolate, framerate, or xfade).
 const clips = [];
+const dt = 1 / FPS;
 for (const s of scenes) {
   const a = s.start;
   const b = s.start + s.total;
-  let idx = frames.findIndex((f) => f.ts > a);
-  if (idx < 0) idx = frames.length - 1;
-  const first = Math.max(0, idx - 1);
-  const list = [];
-  let t = a;
-  for (let i = first; i < frames.length && t < b; i += 1) {
-    const nextTs = i + 1 < frames.length ? Math.min(frames[i + 1].ts, b) : b;
-    const d = nextTs - t;
-    if (d <= 0) continue;
-    list.push(`file '${frames[i].file}'\nduration ${d.toFixed(5)}`);
-    t = nextTs;
+  let idx = 0;
+  while (idx + 1 < frames.length && frames[idx + 1].ts <= a) idx += 1;
+  const held = [];
+  for (let t = a; t < b - 1e-6; t += dt) {
+    while (idx + 1 < frames.length && frames[idx + 1].ts <= t) idx += 1;
+    held.push(frames[Math.min(idx, frames.length - 1)].file);
   }
-  const hold = list.length ? list[list.length - 1].split('\n')[0].replace("file ", "").replace(/'/g, '') : frames[Math.max(0, frames.length - 1)].file;
-  list.push(`file '${hold}'`);
+  if (!held.length) held.push(frames[Math.max(0, frames.length - 1)].file);
+  // After the end-card intro finishes, freeze one opaque still through the last frame.
+  if (s.id === 'end') {
+    const freezeAt = Math.min(held.length - 1, Math.round(0.9 * FPS));
+    const still = held[freezeAt];
+    for (let i = freezeAt; i < held.length; i += 1) held[i] = still;
+  }
+  const list = [];
+  for (const file of held) list.push(`file '${file}'\nduration ${dt.toFixed(6)}`);
+  list.push(`file '${held[held.length - 1]}'`);
   const lf = `${W}/c/${s.id}.txt`;
   writeFileSync(lf, list.join('\n'));
   const clip = `${W}/c/${s.id}.mp4`;
   const fade = s.id === 'hook' ? ',fade=t=in:st=0:d=0.3' : '';
-  const vf = `fps=60,scale=1280:720:flags=lanczos:in_range=pc:out_range=tv,setsar=1,tpad=stop_mode=clone:stop_duration=2,format=yuv420p${fade}`;
-  sh('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lf, '-i', s.wav, '-vf', vf, '-t', s.total.toFixed(3),
-    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-r', '60', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-g', '120',
-    '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', clip]);
+  const vf = `scale=1280:720:flags=lanczos:in_range=pc:out_range=tv,setsar=1,format=yuv420p${fade}`;
+  sh('ffmpeg', [
+    '-y', '-loglevel', 'error',
+    '-f', 'concat', '-safe', '0', '-i', lf,
+    '-i', s.wav,
+    '-vf', vf,
+    '-t', s.total.toFixed(3),
+    '-map', '0:v', '-map', '1:a',
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '17',
+    '-r', String(FPS), '-fps_mode', 'cfr', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-g', String(FPS * 2),
+    '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2',
+    clip,
+  ]);
   clips.push(clip);
   console.log(`clip ${s.id}: ${clipDur(clip).toFixed(2)}s`);
 }
 
 const inputs = clips.flatMap((c) => ['-i', c]);
-const fc = `${clips.map((_, i) => `[${i}:v:0][${i}:a:0]`).join('')}concat=n=${clips.length}:v=1:a=1[v0][a0];[v0]format=yuv420p[v];[a0]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]`;
+const dur = total.toFixed(3);
+const fc = `${clips.map((_, i) => `[${i}:v:0][${i}:a:0]`).join('')}concat=n=${clips.length}:v=1:a=1[v0][a0];[v0]format=yuv420p,tpad=stop_mode=clone:stop_duration=1[v];[a0]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:${dur}[a]`;
 sh('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', fc, '-map', '[v]', '-map', '[a]',
-  '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-r', '60', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-g', '120', '-profile:v', 'high',
-  '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', OUT]);
+  '-c:v', 'libx264', '-preset', 'slow', '-crf', '18',
+  '-r', String(FPS), '-fps_mode', 'cfr', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-g', String(FPS * 2), '-profile:v', 'high',
+  '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2',
+  '-t', dur, '-movflags', '+faststart', OUT]);
 writeFileSync(`${W}/timeline.json`, JSON.stringify(scenes.map((s, i) => ({
   id: s.id,
   start: +scenes.slice(0, i).reduce((x, y) => x + y.total, 0).toFixed(2),

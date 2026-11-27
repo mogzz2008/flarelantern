@@ -20,7 +20,7 @@ Mohammad has confirmed U.S. citizen or permanent-resident eligibility. The publi
 | Interactive Phase 1 prototype | `index.html`, `styles.css`, `src/` | Built. Live at https://mogzz2008.github.io/flarelantern/ (after Pages deploy) |
 | Registration form | Completed on nourishchallenge.org at submit time; a PDF copy of the completed form is also uploaded with the package | Not submitted |
 | Narrative PDF (≤6 pages, 11-pt Calibri or metric-compatible Carlito, 1-inch margins, English) | `narrative/Hoque_Flarelantern.pdf` (5 pages). Suggested filename: `Hoque_Flarelantern.pdf` | Built. Source: `narrative/Hoque_Flarelantern.html` |
-| Official video demonstration (3–5 minutes) | `demo-official.mp4` — 234.90 s (3:54.9), 1280×720, 60 fps, H.264 High yuv420p + AAC LC 48 kHz stereo. Covers Welcome, Privacy, Today, Meals, Symptoms, Timeline (pronounced “N of one”), Nutrients, Protocols, Care Kit, Settings (AI disclosure and accessibility), and a Phase 2 close with an opaque end card | Built for `videoReview`; not yet uploaded to the portal |
+| Official video demonstration (3–5 minutes) | `demo-official.mp4` — 234.37 s (3:54.4), 1280×720, 30 fps (crisp CFR, no frame blending), H.264 High yuv420p + AAC LC 48 kHz stereo. Covers Welcome, Privacy, Today, Meals, Symptoms, Timeline (“honest, single-person associations”), Nutrients, Protocols, Care Kit, Settings (AI disclosure and accessibility), and a Phase 2 close with a solid opaque end card held through the last frame | Built for `videoReview`; not yet uploaded to the portal |
 | Internal review cut | `demo.mp4` — 105.40 s (1:45), same encode profile | Built earlier; not the official upload |
 | No HHS / NIH / OADR logos or endorsement claims | App, narrative, video end card | Observed |
 
@@ -28,7 +28,7 @@ Mohammad has confirmed U.S. citizen or permanent-resident eligibility. The publi
 
 NIH official rules require a **3–5-minute** video that names the participant and application, states the problem, demonstrates the workflow (diet, general symptoms, disease-specific measures, immune-related or outcome measures as applicable), describes intended users, and explains impact, feasibility, and innovation. Narration is encouraged.
 
-`demo-official.mp4` is the official-length cut (3:54.9, inside both the 3–5-minute NIH window and a 3:30–4:00 review target). Decode check: `ffmpeg -v error -i demo-official.mp4 -f null -` exits 0. Loudness is about −16.1 LUFS integrated, true peak −1.4 dBFS. The phrase “N of one” is written in the script as `N., of one,` so the voice says “en of one,” not “and of one.” The Protocols view is shown in full (intention, Mediterranean / AIP flags, phase tracking, and reintroduction challenges).
+`demo-official.mp4` is the official-length cut (3:54.4, inside both the 3–5-minute NIH window and a 3:30–4:00 review target). Decode check: `ffmpeg -v error -i demo-official.mp4 -f null -` exits 0. Loudness is about −16.1 LUFS integrated, true peak −1.1 dBFS. The former “n-of-1” line is now spoken as “honest, single-person associations.” The Protocols view is shown in full (intention, Mediterranean / AIP flags, phase tracking, and reintroduction challenges). The opaque end card is frozen and held through the last frame, with no fade-to-black.
 
 ## Portal submission fields and files (do not submit yet)
 

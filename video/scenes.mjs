@@ -99,7 +99,7 @@ export const scenes = [
         },
       },
       {
-        text: 'Pattern whispers are honest n-of-1 associations, not causal claims, and need at least fourteen paired days.',
+        text: 'Pattern whispers are honest, single-person associations, not causal claims, and need at least fourteen paired days.',
         act: async (h) => {
           await h.scrubTimeline();
         },

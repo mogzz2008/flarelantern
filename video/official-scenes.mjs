@@ -2,7 +2,7 @@ export const VOICE = 'en-US-JennyNeural';
 export const RATE = '-3%';
 
 // Official 3:30–4:00 walkthrough for the NOURISH Phase 1 portal.
-// Pronunciation note: write "N., of one," so Jenny says "en of one", not "and of one".
+// Pronunciation note: say "single-person" rather than "n-of-1" so TTS cannot say "and of one".
 
 export const scenes = [
   {
@@ -115,7 +115,7 @@ export const scenes = [
         },
       },
       {
-        text: 'Pattern whispers are honest N., of one, associations, with a minimum of fourteen paired days. They are not causal claims, and they are not medical advice.',
+        text: 'Pattern whispers are honest, single-person associations, with a minimum of fourteen paired days. They are not causal claims, and they are not medical advice.',
         act: async (h) => {
           await h.scrubTimeline();
         },
