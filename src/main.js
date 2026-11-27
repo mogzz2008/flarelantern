@@ -521,10 +521,10 @@ function viewProtocols() {
   const med = mediterraneanDayScore(meals);
   return `
     <p class="kicker">Nutrition protocols</p>
-    <h1>Intention, then honest tracking</h1>
+    <h1 data-qa="protocols-heading">Intention, then honest tracking</h1>
     <p class="lede">Flarelantern will not tell you to start an elimination diet. If you and your clinician already chose a pattern, you can track it — including the messy middle.</p>
     <div class="grid-2">
-      <section class="card">
+      <section class="card" data-qa="aip-card">
         <h2>Today against two common patterns</h2>
         <p>Mediterranean-pattern score: <strong>${med.score}/10</strong> — ${esc(med.band.label)}</p>
         <p>AIP elimination flags today: <strong>${aip.flagged.length}</strong> of ${aip.total} logged foods.</p>
@@ -533,20 +533,20 @@ function viewProtocols() {
       </section>
       <section class="card">
         <h2>Start or update a protocol</h2>
-        <form data-form="protocol">
+        <form data-form="protocol" data-qa="protocol-form">
           <label>Pattern</label>
           <select name="type"><option value="mediterranean">Mediterranean pattern</option><option value="aip">Autoimmune protocol (AIP)</option><option value="custom">Custom / clinician-guided</option></select>
           <label>Phase</label>
           <select name="phase"><option value="baseline">Baseline</option><option value="elimination">Elimination</option><option value="reintroduction">Reintroduction</option><option value="active" selected>Active / maintenance</option></select>
           <label>Start date</label><input name="startDate" type="date" value="${esc(date)}">
           <label>Notes</label><textarea name="notes"></textarea>
-          <button class="btn primary" type="submit" style="margin-top:12px">Save protocol</button>
+          <button class="btn primary" type="submit" style="margin-top:12px" data-qa="save-protocol">Save protocol</button>
         </form>
       </section>
     </div>
     <section class="card" style="margin-top:18px">
       <h2>Reintroduction challenges</h2>
-      <form data-form="challenge" class="grid-2">
+      <form data-form="challenge" class="grid-2" data-qa="challenge-form">
         <div>
           <label>Protocol</label>
           <select name="protocolId">${(state.protocols || []).map((p) => `<option value="${esc(p.id)}">${esc(p.type)} · ${esc(p.phase)} · ${esc(p.startDate)}</option>`).join('') || '<option value="">Save a protocol first</option>'}</select>
@@ -559,7 +559,7 @@ function viewProtocols() {
         <div style="grid-column:1/-1"><label>Note</label><textarea name="notes"></textarea>
         <button class="btn" type="submit">Log challenge</button></div>
       </form>
-      <div style="margin-top:16px">${(state.protocols || []).map((p) => `
+      <div style="margin-top:16px" data-qa="protocol-list">${(state.protocols || []).map((p) => `
         <article class="log-card">
           <span class="tag">${esc(p.phase)}</span>
           <div><b>${esc(p.type)}</b> from ${esc(p.startDate)}${p.endDate ? ` to ${esc(p.endDate)}` : ''}
@@ -627,7 +627,7 @@ function viewSettings() {
         <div class="chips">${condChips}</div>
       </section>
       <section class="stack">
-        <div class="card">
+        <div class="card" data-qa="access-card">
           <h2>Comfort &amp; access</h2>
           <label class="chip"><input type="checkbox" data-action="toggle-motion" ${state.reducedMotion ? 'checked' : ''}> Reduce motion</label>
           <label class="chip"><input type="checkbox" data-action="toggle-contrast" ${state.highContrast ? 'checked' : ''}> Higher contrast</label>
@@ -642,7 +642,7 @@ function viewSettings() {
           </div>
           <p class="fine">${esc(DEMO_DISCLAIMER)}</p>
         </div>
-        <div class="card">
+        <div class="card" data-qa="ai-disclosure">
           <h2>About this prototype</h2>
           <p>Flarelantern is a Phase 1 prototype for the NIH NOURISH: Autoimmunity Digital Health Challenge. It does not use the HHS, NIH, or OADR logos and does not claim federal endorsement.</p>
           <p class="fine">AI assistance was used in software implementation under the direction of Mohammad Hoque, who scoped the scientific measures, product decisions, and testing. Source code can be provided to NIH for validation and will not be publicly released by NIH under the official rules.</p>

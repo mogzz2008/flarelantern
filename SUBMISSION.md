@@ -8,23 +8,46 @@
 **Deadline:** Friday, January 8, 2027, 8:00 PM ET
 **Portal:** https://www.nourishchallenge.org/
 **Official rules:** https://www.nih.gov/challenges/nourish-autoimmunity-digital-health-challenge
-**Suggested GitHub Pages slug:** `flarelantern` → `https://mogzz2008.github.io/flarelantern/`
+**Live prototype:** https://mogzz2008.github.io/flarelantern/
+**Source:** https://github.com/mogzz2008/flarelantern
 
-This package is ready for local review. **Do not push, upload, or submit** until video review is complete and Mohammad has confirmed U.S. citizen or permanent-resident eligibility and publish approval.
+Mohammad has confirmed U.S. citizen or permanent-resident eligibility. The public GitHub repo and GitHub Pages site may be published for review. **Do not upload `demo-official.mp4` or submit on nourishchallenge.org until `videoReview` of the official cut is complete.**
 
 ## Deliverables checklist
 
 | Required item | Location | Status |
 | --- | --- | --- |
-| Interactive Phase 1 prototype | `index.html`, `styles.css`, `src/` | Built (static, GitHub Pages–ready) |
-| Registration form | Completed on nourishchallenge.org at submit time | Not submitted |
-| Narrative PDF (≤6 pages, 11-pt Calibri or metric-compatible Carlito, 1-inch margins, English) | `narrative/Hoque_Flarelantern.pdf` (5 pages) | Built. Source: `narrative/Hoque_Flarelantern.html` |
-| Video demonstration | `demo.mp4` | Review cut built: 105.4 s (1:45), 1280×720, 60 fps H.264 yuv420p + AAC 48 kHz stereo. Official portal upload must be 3–5 minutes. |
+| Interactive Phase 1 prototype | `index.html`, `styles.css`, `src/` | Built. Live at https://mogzz2008.github.io/flarelantern/ (after Pages deploy) |
+| Registration form | Completed on nourishchallenge.org at submit time; a PDF copy of the completed form is also uploaded with the package | Not submitted |
+| Narrative PDF (≤6 pages, 11-pt Calibri or metric-compatible Carlito, 1-inch margins, English) | `narrative/Hoque_Flarelantern.pdf` (5 pages). Suggested filename: `Hoque_Flarelantern.pdf` | Built. Source: `narrative/Hoque_Flarelantern.html` |
+| Official video demonstration (3–5 minutes) | `demo-official.mp4` — 234.90 s (3:54.9), 1280×720, 60 fps, H.264 High yuv420p + AAC LC 48 kHz stereo. Covers Welcome, Privacy, Today, Meals, Symptoms, Timeline (pronounced “N of one”), Nutrients, Protocols, Care Kit, Settings (AI disclosure and accessibility), and a Phase 2 close with an opaque end card | Built for `videoReview`; not yet uploaded to the portal |
+| Internal review cut | `demo.mp4` — 105.40 s (1:45), same encode profile | Built earlier; not the official upload |
 | No HHS / NIH / OADR logos or endorsement claims | App, narrative, video end card | Observed |
 
-## Official video-length note
+## Official video
 
-NIH official rules require a **3–5-minute** video that names the participant and application, states the problem, demonstrates the workflow (diet, general symptoms, disease-specific measures, immune-related or outcome measures as applicable), describes intended users, and explains impact, feasibility, and innovation. Narration is encouraged. The current `demo.mp4` is a 105.4-second (1:45) high-craft walkthrough for internal `videoReview`. A separate 3–5-minute cut must be produced before the official portal upload.
+NIH official rules require a **3–5-minute** video that names the participant and application, states the problem, demonstrates the workflow (diet, general symptoms, disease-specific measures, immune-related or outcome measures as applicable), describes intended users, and explains impact, feasibility, and innovation. Narration is encouraged.
+
+`demo-official.mp4` is the official-length cut (3:54.9, inside both the 3–5-minute NIH window and a 3:30–4:00 review target). Decode check: `ffmpeg -v error -i demo-official.mp4 -f null -` exits 0. Loudness is about −16.1 LUFS integrated, true peak −1.4 dBFS. The phrase “N of one” is written in the script as `N., of one,` so the voice says “en of one,” not “and of one.” The Protocols view is shown in full (intention, Mediterranean / AIP flags, phase tracking, and reintroduction challenges).
+
+## Portal submission fields and files (do not submit yet)
+
+Submit at https://www.nourishchallenge.org/ after registering and logging in. Official rules: open the **Submission** tab, then:
+
+1. **Title** — suggested: `Flarelantern`
+2. **Brief Description** — suggested: the one-liner above
+3. Check **Acknowledgement of Rules, Terms & Conditions**
+4. Upload the package when prompted:
+   - PDF copy of the completed registration form
+   - PDF narrative: `narrative/Hoque_Flarelantern.pdf`
+   - Video: `demo-official.mp4` (only after official `videoReview`)
+5. Confirm the package is complete, then **Submit**
+
+Registration (https://www.nourishchallenge.org/challenge-registration/), as an **INDIVIDUAL**:
+
+- Section 1: Registrant name; confirm no federal funds were used; register as Individual
+- Section 2: First / Middle / Last name; phone; email; account password; address (line 1, city, state, postal code, country); optional affiliation
+- Certifications: has read the official rules; is eligible to win a cash prize; this is the only NOURISH submission with his participation
 
 ## Judging rubric (each criterion weighted equally)
 
@@ -36,10 +59,10 @@ NIH official rules require a **3–5-minute** video that names the participant a
 
 Proposals must also address privacy and data security, accessibility, interoperability, and long-term sustainability (these sit primarily under Feasibility).
 
-## Eligibility to confirm with Mohammad before submit
+## Eligibility
 
-- U.S. citizen or permanent resident (required to win a monetary prize as an individual)
-- This is the only NOURISH submission he participates in
+- U.S. citizen or permanent resident: **confirmed by Mohammad**
+- This must remain the only NOURISH submission he participates in
 - No federal grant, cooperative-agreement, or contract funds were used
 - AI assistance in software implementation is disclosed in the narrative and in Settings
 - If under 18 (not expected): parental consent would be required
@@ -58,4 +81,4 @@ npm run serve
 npm run qa:browser
 ```
 
-Screenshots from the headless audit are in `docs/screenshots/`. Official rules notes are in `docs/rules/official-phase1-notes.md`.
+Screenshots from the headless audit are in `docs/screenshots/`. Official rules notes are in `docs/rules/official-phase1-notes.md`. Rebuild the official video with `npm run video:official`.

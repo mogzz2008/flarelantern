@@ -5,16 +5,17 @@ import { execFileSync } from 'node:child_process';
 import { mkdirSync, writeFileSync, existsSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { startServer } from '../scripts/serve.mjs';
-import { scenes, VOICE, RATE } from './scenes.mjs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const W = `${ROOT}video/work`;
 const FR = `${W}/frames`;
 const OUT = process.argv[2] || `${ROOT}demo.mp4`;
+const OFFICIAL = process.argv.includes('official') || /official/.test(OUT);
+const { scenes, VOICE, RATE } = await import(OFFICIAL ? './official-scenes.mjs' : './scenes.mjs');
 const TTS = '/workspace/tts-venv/bin/edge-tts';
-const LEAD = 0.2;
-const GAP = 0.12;
-const TAIL = 0.3;
+const LEAD = OFFICIAL ? 0.28 : 0.2;
+const GAP = OFFICIAL ? 0.18 : 0.12;
+const TAIL = OFFICIAL ? 0.45 : 0.3;
 const sh = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 26 }).toString().trim();
 const clipDur = (f) => parseFloat(sh('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]));
 
@@ -46,8 +47,14 @@ for (const s of scenes) {
 }
 const total = scenes.reduce((a, s) => a + s.total, 0);
 console.log(scenes.map((s) => `${s.id}:${s.total.toFixed(1)}s`).join('  '), `TOTAL ${total.toFixed(1)}s`);
-if (total >= 120) {
-  console.warn(`Warning: narration is ${total.toFixed(1)}s; target is under 2 minutes.`);
+if (OFFICIAL) {
+  if (total < 210 || total > 240) {
+    console.error(`Official video must be 3:30–4:00 (210–240s); narration is ${total.toFixed(1)}s.`);
+    process.exit(1);
+  }
+  console.log(`official duration target ok: ${total.toFixed(1)}s (3:30–4:00 window; NIH requires 3–5 min)`);
+} else if (total >= 120) {
+  console.warn(`Warning: narration is ${total.toFixed(1)}s; review-cut target is under 2 minutes.`);
 }
 if (process.env.ONLY_AUDIO) process.exit(0);
 

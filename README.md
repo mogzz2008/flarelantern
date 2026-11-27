@@ -38,10 +38,11 @@ Then open the printed URL. There is no account and no backend.
 
 - Interactive prototype: this static site (GitHub Pages-ready at a path such as `https://mogzz2008.github.io/flarelantern/`)
 - Narrative (≤6 pages, 11-point Calibri-metric type, 1-inch margins): [`narrative/Hoque_Flarelantern.pdf`](narrative/Hoque_Flarelantern.pdf)
-- Video demonstration (official NIH requirement is 3–5 minutes): see `demo.mp4` and `SUBMISSION.md`
+- Official video demonstration (3–5 minutes): [`demo-official.mp4`](demo-official.mp4) (3:54.9). Internal review cut: `demo.mp4`. See `SUBMISSION.md`.
 - Registration form: completed on [nourishchallenge.org](https://www.nourishchallenge.org/) at submission time
 
-Suggested repository slug: **flarelantern**.
+Live prototype: **https://mogzz2008.github.io/flarelantern/**.
+
 
 ## License
 

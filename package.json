@@ -11,7 +11,8 @@
     "serve": "node scripts/serve.mjs",
     "qa:browser": "node scripts/qa-browser.mjs",
     "check": "npm run lint && npm test && npm run qa:browser",
-    "video": "node video/build.mjs"
+    "video": "node video/build.mjs",
+    "video:official": "node video/build.mjs ./demo-official.mp4 official"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
