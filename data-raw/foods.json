@@ -1,0 +1,2292 @@
+[
+  {
+    "id": "olive-oil",
+    "name": "Extra-virgin olive oil",
+    "category": "fats",
+    "tags": [
+      "olive-oil",
+      "mediterranean",
+      "fat"
+    ],
+    "servingLabel": "1 tbsp (14 g)",
+    "servingG": 14,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination (olive oil).",
+    "per100g": {
+      "kcal": 884,
+      "fat": 100,
+      "satFat": 13.8,
+      "mufa": 73.0,
+      "pufa": 10.5,
+      "vitE": 14.4
+    }
+  },
+  {
+    "id": "avocado-oil",
+    "name": "Avocado oil",
+    "category": "fats",
+    "tags": [
+      "fat",
+      "avocado"
+    ],
+    "servingLabel": "1 tbsp (14 g)",
+    "servingG": 14,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 884,
+      "fat": 100,
+      "satFat": 11.6,
+      "mufa": 70.6,
+      "pufa": 13.5,
+      "vitE": 23.3
+    }
+  },
+  {
+    "id": "coconut-oil",
+    "name": "Coconut oil",
+    "category": "fats",
+    "tags": [
+      "fat",
+      "coconut"
+    ],
+    "servingLabel": "1 tbsp (14 g)",
+    "servingG": 14,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 892,
+      "fat": 99.1,
+      "satFat": 82.5,
+      "mufa": 6.3,
+      "pufa": 1.7
+    }
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "category": "dairy",
+    "tags": [
+      "dairy",
+      "fat"
+    ],
+    "servingLabel": "1 tbsp (14 g)",
+    "servingG": 14,
+    "aip": false,
+    "aipNote": "Dairy is typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 717,
+      "fat": 81.1,
+      "satFat": 51.4,
+      "mufa": 21.0,
+      "pufa": 3.0,
+      "vitA": 684,
+      "vitD": 1.5,
+      "vitE": 2.3,
+      "sodium": 11,
+      "calcium": 24
+    }
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado, raw",
+    "category": "produce",
+    "tags": [
+      "fruit",
+      "fat",
+      "mediterranean"
+    ],
+    "servingLabel": "1/2 fruit (68 g)",
+    "servingG": 68,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 160,
+      "protein": 2.0,
+      "carb": 8.5,
+      "fat": 14.7,
+      "fiber": 6.7,
+      "satFat": 2.1,
+      "mufa": 9.8,
+      "pufa": 1.8,
+      "potassium": 485,
+      "magnesium": 29,
+      "folate": 81,
+      "vitC": 10,
+      "vitE": 2.1,
+      "sodium": 7
+    }
+  },
+  {
+    "id": "salmon-cooked",
+    "name": "Atlantic salmon, cooked",
+    "category": "seafood",
+    "tags": [
+      "fish",
+      "seafood",
+      "omega3",
+      "mediterranean"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Fish is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 206,
+      "protein": 22.1,
+      "fat": 12.4,
+      "satFat": 2.5,
+      "mufa": 4.4,
+      "pufa": 4.4,
+      "epa": 0.41,
+      "dha": 0.86,
+      "vitD": 11.0,
+      "selenium": 41.4,
+      "b12": 2.8,
+      "potassium": 384,
+      "magnesium": 30,
+      "zinc": 0.4,
+      "sodium": 61,
+      "vitE": 3.5
+    }
+  },
+  {
+    "id": "sardines-oil",
+    "name": "Sardines, canned in oil, drained",
+    "category": "seafood",
+    "tags": [
+      "fish",
+      "seafood",
+      "omega3",
+      "mediterranean"
+    ],
+    "servingLabel": "3 oz (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Fish is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 208,
+      "protein": 24.6,
+      "fat": 11.5,
+      "satFat": 1.5,
+      "mufa": 3.9,
+      "pufa": 5.1,
+      "epa": 0.47,
+      "dha": 0.51,
+      "calcium": 382,
+      "vitD": 6.8,
+      "b12": 8.9,
+      "selenium": 52.7,
+      "sodium": 307,
+      "iron": 2.9,
+      "vitA": 32
+    }
+  },
+  {
+    "id": "tuna-water",
+    "name": "Tuna, canned in water, drained",
+    "category": "seafood",
+    "tags": [
+      "fish",
+      "seafood",
+      "omega3",
+      "mediterranean"
+    ],
+    "servingLabel": "3 oz (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Fish is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 86,
+      "protein": 19.4,
+      "fat": 0.8,
+      "satFat": 0.2,
+      "epa": 0.02,
+      "dha": 0.2,
+      "selenium": 41,
+      "b12": 2.5,
+      "vitD": 1.7,
+      "sodium": 247,
+      "potassium": 179,
+      "magnesium": 23,
+      "zinc": 0.7
+    }
+  },
+  {
+    "id": "cod-cooked",
+    "name": "Atlantic cod, cooked",
+    "category": "seafood",
+    "tags": [
+      "fish",
+      "seafood",
+      "mediterranean"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Fish is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 82,
+      "protein": 17.8,
+      "fat": 0.7,
+      "dha": 0.15,
+      "selenium": 33,
+      "b12": 1.0,
+      "vitD": 1.1,
+      "potassium": 244,
+      "magnesium": 32,
+      "sodium": 78
+    }
+  },
+  {
+    "id": "shrimp-cooked",
+    "name": "Shrimp, cooked",
+    "category": "seafood",
+    "tags": [
+      "seafood",
+      "fish",
+      "mediterranean"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Seafood is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 99,
+      "protein": 24.0,
+      "fat": 0.3,
+      "epa": 0.17,
+      "dha": 0.14,
+      "selenium": 49.5,
+      "b12": 1.7,
+      "zinc": 1.6,
+      "sodium": 111,
+      "magnesium": 39,
+      "iron": 0.5
+    }
+  },
+  {
+    "id": "mackerel-cooked",
+    "name": "Atlantic mackerel, cooked",
+    "category": "seafood",
+    "tags": [
+      "fish",
+      "seafood",
+      "omega3",
+      "mediterranean"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Fish is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 262,
+      "protein": 23.9,
+      "fat": 17.8,
+      "satFat": 4.2,
+      "epa": 0.5,
+      "dha": 0.7,
+      "vitD": 16.1,
+      "b12": 19,
+      "selenium": 51.6,
+      "sodium": 83,
+      "potassium": 401,
+      "vitA": 54
+    }
+  },
+  {
+    "id": "chicken-breast",
+    "name": "Chicken breast, roasted, skinless",
+    "category": "protein",
+    "tags": [
+      "poultry"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Poultry is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 165,
+      "protein": 31.0,
+      "fat": 3.6,
+      "satFat": 1.0,
+      "mufa": 1.2,
+      "pufa": 0.8,
+      "selenium": 27,
+      "b12": 0.3,
+      "zinc": 1.0,
+      "sodium": 74,
+      "potassium": 256,
+      "magnesium": 29,
+      "iron": 0.5
+    }
+  },
+  {
+    "id": "turkey-ground",
+    "name": "Ground turkey, cooked (93% lean)",
+    "category": "protein",
+    "tags": [
+      "poultry"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Poultry is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 176,
+      "protein": 27.1,
+      "fat": 7.0,
+      "satFat": 1.8,
+      "selenium": 31,
+      "zinc": 3.0,
+      "sodium": 78,
+      "potassium": 269,
+      "b12": 1.6,
+      "iron": 1.5,
+      "magnesium": 24
+    }
+  },
+  {
+    "id": "beef-sirloin",
+    "name": "Beef sirloin, broiled, trimmed",
+    "category": "protein",
+    "tags": [
+      "red-meat"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Fresh meat is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 183,
+      "protein": 26.8,
+      "fat": 7.8,
+      "satFat": 3.0,
+      "mufa": 3.3,
+      "zinc": 5.0,
+      "iron": 1.8,
+      "b12": 1.5,
+      "selenium": 28,
+      "sodium": 54,
+      "potassium": 315,
+      "magnesium": 22
+    }
+  },
+  {
+    "id": "beef-ground-90",
+    "name": "Ground beef, 90% lean, cooked",
+    "category": "protein",
+    "tags": [
+      "red-meat"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Fresh meat is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 202,
+      "protein": 27.0,
+      "fat": 9.5,
+      "satFat": 3.7,
+      "mufa": 4.1,
+      "zinc": 6.4,
+      "iron": 2.6,
+      "b12": 2.5,
+      "selenium": 21,
+      "sodium": 72,
+      "potassium": 318,
+      "magnesium": 21
+    }
+  },
+  {
+    "id": "pork-tenderloin",
+    "name": "Pork tenderloin, roasted",
+    "category": "protein",
+    "tags": [
+      "meat"
+    ],
+    "servingLabel": "3 oz cooked (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Fresh meat is typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 143,
+      "protein": 26.2,
+      "fat": 3.5,
+      "satFat": 1.2,
+      "zinc": 2.4,
+      "b12": 0.6,
+      "selenium": 38,
+      "sodium": 57,
+      "potassium": 421,
+      "magnesium": 29
+    }
+  },
+  {
+    "id": "bacon",
+    "name": "Bacon, pan-fried",
+    "category": "protein",
+    "tags": [
+      "processed-meat",
+      "red-meat",
+      "ultra-processed"
+    ],
+    "servingLabel": "2 slices (16 g)",
+    "servingG": 16,
+    "aip": false,
+    "aipNote": "Processed meats are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 541,
+      "protein": 37.0,
+      "fat": 42.0,
+      "satFat": 14,
+      "sodium": 1717,
+      "selenium": 62,
+      "zinc": 3.5,
+      "b12": 1.2
+    }
+  },
+  {
+    "id": "bone-broth",
+    "name": "Chicken bone broth",
+    "category": "protein",
+    "tags": [
+      "broth"
+    ],
+    "servingLabel": "1 cup (240 g)",
+    "servingG": 240,
+    "aip": true,
+    "aipNote": "Bone broth is typically included during AIP elimination.",
+    "per100g": {
+      "kcal": 16,
+      "protein": 2.5,
+      "fat": 0.2,
+      "sodium": 350,
+      "potassium": 90,
+      "magnesium": 3
+    }
+  },
+  {
+    "id": "egg-whole",
+    "name": "Egg, whole, hard-boiled",
+    "category": "protein",
+    "tags": [
+      "egg"
+    ],
+    "servingLabel": "1 large (50 g)",
+    "servingG": 50,
+    "aip": false,
+    "aipNote": "Eggs are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 155,
+      "protein": 12.6,
+      "fat": 10.6,
+      "satFat": 3.3,
+      "mufa": 4.1,
+      "pufa": 1.4,
+      "dha": 0.04,
+      "vitD": 2.2,
+      "selenium": 30.7,
+      "b12": 1.1,
+      "vitA": 160,
+      "folate": 44,
+      "sodium": 124,
+      "zinc": 1.1,
+      "iron": 1.2
+    }
+  },
+  {
+    "id": "tofu-firm",
+    "name": "Firm tofu, calcium-set",
+    "category": "protein",
+    "tags": [
+      "tofu",
+      "soy",
+      "legume"
+    ],
+    "servingLabel": "3 oz (85 g)",
+    "servingG": 85,
+    "aip": false,
+    "aipNote": "Soy and legumes are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 144,
+      "protein": 17.3,
+      "fat": 8.7,
+      "carb": 2.8,
+      "fiber": 2.3,
+      "satFat": 1.3,
+      "mufa": 1.9,
+      "pufa": 4.9,
+      "calcium": 350,
+      "iron": 2.7,
+      "magnesium": 58,
+      "zinc": 1.6,
+      "selenium": 17,
+      "folate": 19,
+      "sodium": 14
+    }
+  },
+  {
+    "id": "tempeh",
+    "name": "Tempeh",
+    "category": "protein",
+    "tags": [
+      "soy",
+      "legume"
+    ],
+    "servingLabel": "3 oz (85 g)",
+    "servingG": 85,
+    "aip": false,
+    "aipNote": "Soy and legumes are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 192,
+      "protein": 20.3,
+      "fat": 10.8,
+      "carb": 7.6,
+      "fiber": 4.1,
+      "calcium": 111,
+      "iron": 2.7,
+      "magnesium": 81,
+      "zinc": 1.1,
+      "sodium": 9
+    }
+  },
+  {
+    "id": "yogurt-greek-plain",
+    "name": "Greek yogurt, plain, nonfat",
+    "category": "dairy",
+    "tags": [
+      "dairy",
+      "yogurt"
+    ],
+    "servingLabel": "3/4 cup (170 g)",
+    "servingG": 170,
+    "aip": false,
+    "aipNote": "Dairy is typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 59,
+      "protein": 10.2,
+      "carb": 3.6,
+      "fat": 0.4,
+      "calcium": 110,
+      "sodium": 36,
+      "potassium": 141,
+      "b12": 0.7,
+      "zinc": 0.5,
+      "selenium": 9.7,
+      "magnesium": 11
+    }
+  },
+  {
+    "id": "yogurt-plain-whole",
+    "name": "Yogurt, plain, whole milk",
+    "category": "dairy",
+    "tags": [
+      "dairy",
+      "yogurt"
+    ],
+    "servingLabel": "3/4 cup (170 g)",
+    "servingG": 170,
+    "aip": false,
+    "aipNote": "Dairy is typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 61,
+      "protein": 3.5,
+      "carb": 4.7,
+      "fat": 3.3,
+      "satFat": 2.1,
+      "calcium": 121,
+      "sodium": 46,
+      "potassium": 155,
+      "b12": 0.4,
+      "vitA": 27
+    }
+  },
+  {
+    "id": "milk-2pct",
+    "name": "Milk, 2%, fortified",
+    "category": "dairy",
+    "tags": [
+      "dairy"
+    ],
+    "servingLabel": "1 cup (244 g)",
+    "servingG": 244,
+    "aip": false,
+    "aipNote": "Dairy is typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 50,
+      "protein": 3.3,
+      "carb": 4.8,
+      "fat": 2.0,
+      "satFat": 1.3,
+      "calcium": 120,
+      "vitD": 1.2,
+      "b12": 0.5,
+      "potassium": 140,
+      "sodium": 47,
+      "vitA": 55
+    }
+  },
+  {
+    "id": "cheddar",
+    "name": "Cheddar cheese",
+    "category": "dairy",
+    "tags": [
+      "dairy"
+    ],
+    "servingLabel": "1 oz (28 g)",
+    "servingG": 28,
+    "aip": false,
+    "aipNote": "Dairy is typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 403,
+      "protein": 24.9,
+      "fat": 33.1,
+      "satFat": 18.9,
+      "carb": 1.3,
+      "calcium": 721,
+      "sodium": 621,
+      "vitA": 265,
+      "b12": 0.8,
+      "zinc": 3.6,
+      "selenium": 28
+    }
+  },
+  {
+    "id": "cottage-lowfat",
+    "name": "Cottage cheese, low-fat (1%)",
+    "category": "dairy",
+    "tags": [
+      "dairy"
+    ],
+    "servingLabel": "1/2 cup (113 g)",
+    "servingG": 113,
+    "aip": false,
+    "aipNote": "Dairy is typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 72,
+      "protein": 12.4,
+      "carb": 2.7,
+      "fat": 1.0,
+      "calcium": 61,
+      "sodium": 364,
+      "potassium": 86,
+      "b12": 0.5,
+      "selenium": 9
+    }
+  },
+  {
+    "id": "lentils-cooked",
+    "name": "Lentils, cooked",
+    "category": "legumes",
+    "tags": [
+      "legume",
+      "mediterranean"
+    ],
+    "servingLabel": "1/2 cup (99 g)",
+    "servingG": 99,
+    "aip": false,
+    "aipNote": "Legumes are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 116,
+      "protein": 9.0,
+      "carb": 20.1,
+      "fiber": 7.9,
+      "fat": 0.4,
+      "folate": 181,
+      "iron": 3.3,
+      "magnesium": 36,
+      "potassium": 369,
+      "zinc": 1.3,
+      "sodium": 2
+    }
+  },
+  {
+    "id": "black-beans",
+    "name": "Black beans, cooked",
+    "category": "legumes",
+    "tags": [
+      "legume",
+      "mediterranean"
+    ],
+    "servingLabel": "1/2 cup (86 g)",
+    "servingG": 86,
+    "aip": false,
+    "aipNote": "Legumes are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 132,
+      "protein": 8.9,
+      "carb": 23.7,
+      "fiber": 8.7,
+      "fat": 0.5,
+      "folate": 149,
+      "iron": 2.1,
+      "magnesium": 70,
+      "potassium": 355,
+      "zinc": 1.0,
+      "sodium": 1
+    }
+  },
+  {
+    "id": "chickpeas",
+    "name": "Chickpeas, cooked",
+    "category": "legumes",
+    "tags": [
+      "legume",
+      "mediterranean"
+    ],
+    "servingLabel": "1/2 cup (82 g)",
+    "servingG": 82,
+    "aip": false,
+    "aipNote": "Legumes are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 164,
+      "protein": 8.9,
+      "carb": 27.4,
+      "fiber": 7.6,
+      "fat": 2.6,
+      "folate": 172,
+      "iron": 2.9,
+      "magnesium": 48,
+      "potassium": 291,
+      "zinc": 1.5,
+      "sodium": 7
+    }
+  },
+  {
+    "id": "hummus",
+    "name": "Hummus, commercial",
+    "category": "legumes",
+    "tags": [
+      "legume",
+      "mediterranean"
+    ],
+    "servingLabel": "1/4 cup (60 g)",
+    "servingG": 60,
+    "aip": false,
+    "aipNote": "Legumes and often seed oils are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 166,
+      "protein": 7.9,
+      "carb": 14.3,
+      "fiber": 6.0,
+      "fat": 9.6,
+      "satFat": 1.4,
+      "mufa": 4.0,
+      "sodium": 379,
+      "folate": 83,
+      "iron": 2.4,
+      "magnesium": 71
+    }
+  },
+  {
+    "id": "oats-cooked",
+    "name": "Oatmeal, cooked, unsweetened",
+    "category": "grains",
+    "tags": [
+      "whole-grain",
+      "grain"
+    ],
+    "servingLabel": "1 cup cooked (234 g)",
+    "servingG": 234,
+    "aip": false,
+    "aipNote": "Grains are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 71,
+      "protein": 2.5,
+      "carb": 12.0,
+      "fiber": 1.7,
+      "fat": 1.5,
+      "magnesium": 27,
+      "zinc": 1.0,
+      "iron": 0.9,
+      "potassium": 70,
+      "folate": 6,
+      "sodium": 4
+    }
+  },
+  {
+    "id": "brown-rice",
+    "name": "Brown rice, cooked",
+    "category": "grains",
+    "tags": [
+      "whole-grain",
+      "grain"
+    ],
+    "servingLabel": "1/2 cup cooked (98 g)",
+    "servingG": 98,
+    "aip": false,
+    "aipNote": "Grains are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 123,
+      "protein": 2.7,
+      "carb": 25.6,
+      "fiber": 1.6,
+      "fat": 1.0,
+      "magnesium": 39,
+      "selenium": 9.8,
+      "potassium": 86,
+      "zinc": 0.7,
+      "sodium": 1
+    }
+  },
+  {
+    "id": "quinoa-cooked",
+    "name": "Quinoa, cooked",
+    "category": "grains",
+    "tags": [
+      "whole-grain",
+      "grain"
+    ],
+    "servingLabel": "1/2 cup cooked (93 g)",
+    "servingG": 93,
+    "aip": false,
+    "aipNote": "Grains and pseudo-grains are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 120,
+      "protein": 4.4,
+      "carb": 21.3,
+      "fiber": 2.8,
+      "fat": 1.9,
+      "magnesium": 64,
+      "folate": 42,
+      "iron": 1.5,
+      "zinc": 1.1,
+      "potassium": 172,
+      "sodium": 7
+    }
+  },
+  {
+    "id": "white-rice",
+    "name": "White rice, cooked",
+    "category": "grains",
+    "tags": [
+      "grain"
+    ],
+    "servingLabel": "1/2 cup cooked (79 g)",
+    "servingG": 79,
+    "aip": false,
+    "aipNote": "Grains are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 130,
+      "protein": 2.7,
+      "carb": 28.2,
+      "fiber": 0.4,
+      "fat": 0.3,
+      "folate": 58,
+      "iron": 1.2,
+      "selenium": 7.5,
+      "sodium": 1,
+      "potassium": 35
+    }
+  },
+  {
+    "id": "ww-bread",
+    "name": "Whole-wheat bread",
+    "category": "grains",
+    "tags": [
+      "whole-grain",
+      "grain"
+    ],
+    "servingLabel": "1 slice (32 g)",
+    "servingG": 32,
+    "aip": false,
+    "aipNote": "Grains are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 247,
+      "protein": 13.0,
+      "carb": 41.0,
+      "fiber": 7.0,
+      "fat": 3.4,
+      "sodium": 450,
+      "iron": 2.5,
+      "magnesium": 82,
+      "folate": 50,
+      "zinc": 1.8,
+      "selenium": 25
+    }
+  },
+  {
+    "id": "white-bread",
+    "name": "White bread",
+    "category": "grains",
+    "tags": [
+      "grain",
+      "ultra-processed"
+    ],
+    "servingLabel": "1 slice (29 g)",
+    "servingG": 29,
+    "aip": false,
+    "aipNote": "Grains are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 265,
+      "protein": 8.9,
+      "carb": 49.0,
+      "fiber": 2.7,
+      "fat": 3.3,
+      "sodium": 490,
+      "iron": 3.6,
+      "folate": 111,
+      "calcium": 144
+    }
+  },
+  {
+    "id": "ww-pasta",
+    "name": "Whole-wheat pasta, cooked",
+    "category": "grains",
+    "tags": [
+      "whole-grain",
+      "grain"
+    ],
+    "servingLabel": "1 cup cooked (140 g)",
+    "servingG": 140,
+    "aip": false,
+    "aipNote": "Grains are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 124,
+      "protein": 5.3,
+      "carb": 26.5,
+      "fiber": 3.2,
+      "fat": 0.5,
+      "magnesium": 42,
+      "selenium": 36,
+      "zinc": 1.1,
+      "folate": 21,
+      "sodium": 4
+    }
+  },
+  {
+    "id": "walnuts",
+    "name": "Walnuts, raw",
+    "category": "nuts",
+    "tags": [
+      "nut",
+      "seed",
+      "mediterranean"
+    ],
+    "servingLabel": "1 oz (28 g)",
+    "servingG": 28,
+    "aip": false,
+    "aipNote": "Nuts are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 654,
+      "protein": 15.2,
+      "carb": 13.7,
+      "fiber": 6.7,
+      "fat": 65.2,
+      "satFat": 6.1,
+      "mufa": 8.9,
+      "pufa": 47.2,
+      "magnesium": 158,
+      "zinc": 3.1,
+      "folate": 98,
+      "vitE": 0.7,
+      "potassium": 441,
+      "iron": 2.9,
+      "selenium": 4.9,
+      "sodium": 2
+    }
+  },
+  {
+    "id": "almonds",
+    "name": "Almonds, raw",
+    "category": "nuts",
+    "tags": [
+      "nut",
+      "mediterranean"
+    ],
+    "servingLabel": "1 oz (28 g)",
+    "servingG": 28,
+    "aip": false,
+    "aipNote": "Nuts are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 579,
+      "protein": 21.2,
+      "carb": 21.6,
+      "fiber": 12.5,
+      "fat": 49.9,
+      "satFat": 3.8,
+      "mufa": 31.6,
+      "pufa": 12.3,
+      "vitE": 25.6,
+      "magnesium": 270,
+      "calcium": 269,
+      "iron": 3.7,
+      "zinc": 3.1,
+      "potassium": 733,
+      "sodium": 1
+    }
+  },
+  {
+    "id": "chia",
+    "name": "Chia seeds",
+    "category": "nuts",
+    "tags": [
+      "seed"
+    ],
+    "servingLabel": "1 tbsp (12 g)",
+    "servingG": 12,
+    "aip": false,
+    "aipNote": "Seeds are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 486,
+      "protein": 16.5,
+      "carb": 42.1,
+      "fiber": 34.4,
+      "fat": 30.7,
+      "satFat": 3.3,
+      "pufa": 23.7,
+      "calcium": 631,
+      "magnesium": 335,
+      "iron": 7.7,
+      "zinc": 4.6,
+      "selenium": 55,
+      "potassium": 407,
+      "sodium": 16
+    }
+  },
+  {
+    "id": "flax-ground",
+    "name": "Ground flaxseed",
+    "category": "nuts",
+    "tags": [
+      "seed"
+    ],
+    "servingLabel": "1 tbsp (7 g)",
+    "servingG": 7,
+    "aip": false,
+    "aipNote": "Seeds are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 534,
+      "protein": 18.3,
+      "carb": 28.9,
+      "fiber": 27.3,
+      "fat": 42.2,
+      "pufa": 28.7,
+      "magnesium": 392,
+      "calcium": 255,
+      "iron": 5.7,
+      "zinc": 4.3,
+      "potassium": 813,
+      "selenium": 25,
+      "sodium": 30
+    }
+  },
+  {
+    "id": "peanut-butter",
+    "name": "Peanut butter, natural",
+    "category": "nuts",
+    "tags": [
+      "nut",
+      "legume"
+    ],
+    "servingLabel": "2 tbsp (32 g)",
+    "servingG": 32,
+    "aip": false,
+    "aipNote": "Legumes and nuts are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 588,
+      "protein": 25.1,
+      "carb": 20.0,
+      "fiber": 6.0,
+      "fat": 50.0,
+      "satFat": 10.0,
+      "mufa": 24,
+      "pufa": 14,
+      "magnesium": 168,
+      "zinc": 2.5,
+      "sodium": 156,
+      "folate": 87,
+      "iron": 1.9
+    }
+  },
+  {
+    "id": "spinach-raw",
+    "name": "Spinach, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "leafy-green",
+      "mediterranean"
+    ],
+    "servingLabel": "2 cups raw (60 g)",
+    "servingG": 60,
+    "aip": true,
+    "aipNote": "Leafy greens are typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 23,
+      "protein": 2.9,
+      "carb": 3.6,
+      "fiber": 2.2,
+      "fat": 0.4,
+      "vitA": 469,
+      "vitC": 28,
+      "folate": 194,
+      "magnesium": 79,
+      "iron": 2.7,
+      "calcium": 99,
+      "potassium": 558,
+      "vitE": 2.0,
+      "sodium": 79
+    }
+  },
+  {
+    "id": "kale-raw",
+    "name": "Kale, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "leafy-green",
+      "mediterranean"
+    ],
+    "servingLabel": "1 cup chopped (30 g)",
+    "servingG": 30,
+    "aip": true,
+    "aipNote": "Leafy greens are typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 35,
+      "protein": 2.9,
+      "carb": 4.4,
+      "fiber": 4.1,
+      "fat": 1.5,
+      "vitA": 241,
+      "vitC": 93,
+      "calcium": 254,
+      "magnesium": 33,
+      "potassium": 348,
+      "folate": 62,
+      "iron": 1.6,
+      "sodium": 53
+    }
+  },
+  {
+    "id": "broccoli-cooked",
+    "name": "Broccoli, cooked",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "mediterranean"
+    ],
+    "servingLabel": "1 cup chopped (156 g)",
+    "servingG": 156,
+    "aip": true,
+    "aipNote": "Cruciferous vegetables are typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 35,
+      "protein": 2.4,
+      "carb": 7.2,
+      "fiber": 3.3,
+      "fat": 0.4,
+      "vitC": 65,
+      "folate": 108,
+      "vitA": 77,
+      "potassium": 293,
+      "calcium": 40,
+      "magnesium": 21,
+      "sodium": 41
+    }
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1 cup chopped (107 g)",
+    "servingG": 107,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 25,
+      "protein": 1.9,
+      "carb": 5.0,
+      "fiber": 2.0,
+      "fat": 0.3,
+      "vitC": 48,
+      "folate": 57,
+      "potassium": 299,
+      "sodium": 30,
+      "magnesium": 15
+    }
+  },
+  {
+    "id": "sweet-potato",
+    "name": "Sweet potato, baked with skin",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "mediterranean"
+    ],
+    "servingLabel": "1 medium (114 g)",
+    "servingG": 114,
+    "aip": true,
+    "aipNote": "Sweet potatoes are typically allowed during AIP elimination (they are not nightshades).",
+    "per100g": {
+      "kcal": 90,
+      "protein": 2.0,
+      "carb": 20.7,
+      "fiber": 3.3,
+      "fat": 0.2,
+      "vitA": 961,
+      "vitC": 19.6,
+      "potassium": 475,
+      "magnesium": 27,
+      "calcium": 38,
+      "sodium": 36,
+      "vitE": 0.7
+    }
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "mediterranean"
+    ],
+    "servingLabel": "1 medium (61 g)",
+    "servingG": 61,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 41,
+      "protein": 0.9,
+      "carb": 9.6,
+      "fiber": 2.8,
+      "fat": 0.2,
+      "vitA": 835,
+      "vitC": 5.9,
+      "potassium": 320,
+      "sodium": 69
+    }
+  },
+  {
+    "id": "zucchini",
+    "name": "Zucchini, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1 cup sliced (113 g)",
+    "servingG": 113,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 17,
+      "protein": 1.2,
+      "carb": 3.1,
+      "fiber": 1.0,
+      "fat": 0.3,
+      "vitC": 17.9,
+      "potassium": 261,
+      "vitA": 10,
+      "magnesium": 18,
+      "sodium": 8
+    }
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1 cup sliced (104 g)",
+    "servingG": 104,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 15,
+      "protein": 0.7,
+      "carb": 3.6,
+      "fiber": 0.5,
+      "fat": 0.1,
+      "vitC": 2.8,
+      "potassium": 147,
+      "sodium": 2
+    }
+  },
+  {
+    "id": "cabbage",
+    "name": "Green cabbage, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1 cup shredded (89 g)",
+    "servingG": 89,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 25,
+      "protein": 1.3,
+      "carb": 5.8,
+      "fiber": 2.5,
+      "fat": 0.1,
+      "vitC": 36.6,
+      "folate": 43,
+      "potassium": 170,
+      "sodium": 18
+    }
+  },
+  {
+    "id": "beet",
+    "name": "Beet, cooked",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1/2 cup (85 g)",
+    "servingG": 85,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 44,
+      "protein": 1.7,
+      "carb": 10.0,
+      "fiber": 2.0,
+      "fat": 0.2,
+      "folate": 80,
+      "potassium": 305,
+      "sodium": 77,
+      "magnesium": 23
+    }
+  },
+  {
+    "id": "butternut",
+    "name": "Butternut squash, baked",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1 cup cubed (205 g)",
+    "servingG": 205,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 40,
+      "protein": 0.9,
+      "carb": 10.5,
+      "fiber": 3.2,
+      "fat": 0.1,
+      "vitA": 558,
+      "vitC": 15,
+      "potassium": 284,
+      "magnesium": 29,
+      "calcium": 41,
+      "sodium": 4
+    }
+  },
+  {
+    "id": "mushrooms",
+    "name": "White mushrooms, cooked",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1/2 cup pieces (78 g)",
+    "servingG": 78,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 28,
+      "protein": 2.2,
+      "carb": 5.3,
+      "fiber": 2.2,
+      "fat": 0.5,
+      "selenium": 13.4,
+      "potassium": 356,
+      "sodium": 2
+    }
+  },
+  {
+    "id": "onion",
+    "name": "Onion, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "sofrito",
+      "mediterranean"
+    ],
+    "servingLabel": "1/2 cup chopped (80 g)",
+    "servingG": 80,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 40,
+      "protein": 1.1,
+      "carb": 9.3,
+      "fiber": 1.7,
+      "fat": 0.1,
+      "vitC": 7.4,
+      "potassium": 146,
+      "folate": 19,
+      "sodium": 4
+    }
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "sofrito",
+      "mediterranean"
+    ],
+    "servingLabel": "1 clove (3 g)",
+    "servingG": 3,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 149,
+      "protein": 6.4,
+      "carb": 33.1,
+      "fiber": 2.1,
+      "fat": 0.5,
+      "vitC": 31,
+      "selenium": 14.2,
+      "sodium": 17
+    }
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger root, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1 tbsp minced (6 g)",
+    "servingG": 6,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 80,
+      "protein": 1.8,
+      "carb": 17.8,
+      "fiber": 2.0,
+      "fat": 0.8,
+      "potassium": 415,
+      "magnesium": 43,
+      "sodium": 13
+    }
+  },
+  {
+    "id": "mixed-greens",
+    "name": "Mixed salad greens",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "leafy-green",
+      "mediterranean"
+    ],
+    "servingLabel": "2 cups (70 g)",
+    "servingG": 70,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 17,
+      "protein": 1.5,
+      "carb": 3.1,
+      "fiber": 1.5,
+      "fat": 0.2,
+      "vitA": 370,
+      "vitC": 15,
+      "folate": 80,
+      "potassium": 290,
+      "sodium": 28
+    }
+  },
+  {
+    "id": "asparagus",
+    "name": "Asparagus, cooked",
+    "category": "produce",
+    "tags": [
+      "vegetable"
+    ],
+    "servingLabel": "1 cup (180 g)",
+    "servingG": 180,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 22,
+      "protein": 2.4,
+      "carb": 4.1,
+      "fiber": 2.0,
+      "fat": 0.2,
+      "folate": 149,
+      "vitA": 50,
+      "vitC": 7.7,
+      "potassium": 224,
+      "sodium": 14
+    }
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "nightshade",
+      "sofrito",
+      "mediterranean"
+    ],
+    "servingLabel": "1 medium (123 g)",
+    "servingG": 123,
+    "aip": false,
+    "aipNote": "Nightshades (including tomatoes) are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 18,
+      "protein": 0.9,
+      "carb": 3.9,
+      "fiber": 1.2,
+      "fat": 0.2,
+      "vitC": 13.7,
+      "vitA": 42,
+      "potassium": 237,
+      "folate": 15,
+      "sodium": 5
+    }
+  },
+  {
+    "id": "tomato-sauce",
+    "name": "Tomato sauce, canned",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "nightshade",
+      "sofrito",
+      "mediterranean"
+    ],
+    "servingLabel": "1/2 cup (122 g)",
+    "servingG": 122,
+    "aip": false,
+    "aipNote": "Nightshades are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 24,
+      "protein": 1.2,
+      "carb": 5.3,
+      "fiber": 1.5,
+      "fat": 0.3,
+      "sodium": 424,
+      "vitA": 22,
+      "vitC": 7,
+      "potassium": 331
+    }
+  },
+  {
+    "id": "red-pepper",
+    "name": "Red bell pepper, raw",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "nightshade",
+      "mediterranean"
+    ],
+    "servingLabel": "1 cup chopped (149 g)",
+    "servingG": 149,
+    "aip": false,
+    "aipNote": "Nightshades (including peppers) are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 31,
+      "protein": 1.0,
+      "carb": 6.0,
+      "fiber": 2.1,
+      "fat": 0.3,
+      "vitC": 128,
+      "vitA": 157,
+      "vitE": 1.6,
+      "potassium": 211,
+      "folate": 46,
+      "sodium": 4
+    }
+  },
+  {
+    "id": "potato-baked",
+    "name": "Potato, baked with skin",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "nightshade"
+    ],
+    "servingLabel": "1 medium (173 g)",
+    "servingG": 173,
+    "aip": false,
+    "aipNote": "White potatoes are nightshades and are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 93,
+      "protein": 2.5,
+      "carb": 21.1,
+      "fiber": 2.2,
+      "fat": 0.1,
+      "potassium": 535,
+      "vitC": 9.6,
+      "magnesium": 28,
+      "iron": 1.1,
+      "folate": 28,
+      "sodium": 10
+    }
+  },
+  {
+    "id": "eggplant",
+    "name": "Eggplant, cooked",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "nightshade"
+    ],
+    "servingLabel": "1 cup (99 g)",
+    "servingG": 99,
+    "aip": false,
+    "aipNote": "Nightshades are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 35,
+      "protein": 0.8,
+      "carb": 8.6,
+      "fiber": 2.5,
+      "fat": 0.2,
+      "potassium": 123,
+      "sodium": 1,
+      "vitC": 1.3
+    }
+  },
+  {
+    "id": "blueberry",
+    "name": "Blueberries, raw",
+    "category": "produce",
+    "tags": [
+      "fruit",
+      "mediterranean"
+    ],
+    "servingLabel": "1 cup (148 g)",
+    "servingG": 148,
+    "aip": true,
+    "aipNote": "Fruit is typically allowed in moderation during AIP elimination.",
+    "per100g": {
+      "kcal": 57,
+      "protein": 0.7,
+      "carb": 14.5,
+      "fiber": 2.4,
+      "fat": 0.3,
+      "vitC": 9.7,
+      "potassium": 77,
+      "sodium": 1
+    }
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberries, raw",
+    "category": "produce",
+    "tags": [
+      "fruit",
+      "mediterranean"
+    ],
+    "servingLabel": "1 cup sliced (166 g)",
+    "servingG": 166,
+    "aip": true,
+    "aipNote": "Fruit is typically allowed in moderation during AIP elimination.",
+    "per100g": {
+      "kcal": 32,
+      "protein": 0.7,
+      "carb": 7.7,
+      "fiber": 2.0,
+      "fat": 0.3,
+      "vitC": 58.8,
+      "folate": 24,
+      "potassium": 153,
+      "sodium": 1
+    }
+  },
+  {
+    "id": "banana",
+    "name": "Banana, raw",
+    "category": "produce",
+    "tags": [
+      "fruit"
+    ],
+    "servingLabel": "1 medium (118 g)",
+    "servingG": 118,
+    "aip": true,
+    "aipNote": "Fruit is typically allowed in moderation during AIP elimination.",
+    "per100g": {
+      "kcal": 89,
+      "protein": 1.1,
+      "carb": 22.8,
+      "fiber": 2.6,
+      "fat": 0.3,
+      "potassium": 358,
+      "vitC": 8.7,
+      "magnesium": 27,
+      "sodium": 1
+    }
+  },
+  {
+    "id": "apple",
+    "name": "Apple, raw, with skin",
+    "category": "produce",
+    "tags": [
+      "fruit",
+      "mediterranean"
+    ],
+    "servingLabel": "1 medium (182 g)",
+    "servingG": 182,
+    "aip": true,
+    "aipNote": "Fruit is typically allowed in moderation during AIP elimination.",
+    "per100g": {
+      "kcal": 52,
+      "protein": 0.3,
+      "carb": 13.8,
+      "fiber": 2.4,
+      "fat": 0.2,
+      "vitC": 4.6,
+      "potassium": 107,
+      "sodium": 1
+    }
+  },
+  {
+    "id": "orange",
+    "name": "Orange, raw",
+    "category": "produce",
+    "tags": [
+      "fruit",
+      "mediterranean"
+    ],
+    "servingLabel": "1 medium (131 g)",
+    "servingG": 131,
+    "aip": true,
+    "aipNote": "Fruit is typically allowed in moderation during AIP elimination.",
+    "per100g": {
+      "kcal": 47,
+      "protein": 0.9,
+      "carb": 11.8,
+      "fiber": 2.4,
+      "fat": 0.1,
+      "vitC": 53.2,
+      "folate": 30,
+      "potassium": 181,
+      "calcium": 40
+    }
+  },
+  {
+    "id": "kiwi",
+    "name": "Kiwi fruit, raw",
+    "category": "produce",
+    "tags": [
+      "fruit"
+    ],
+    "servingLabel": "1 fruit (69 g)",
+    "servingG": 69,
+    "aip": true,
+    "aipNote": "Fruit is typically allowed in moderation during AIP elimination.",
+    "per100g": {
+      "kcal": 61,
+      "protein": 1.1,
+      "carb": 14.7,
+      "fiber": 3.0,
+      "fat": 0.5,
+      "vitC": 92.7,
+      "potassium": 312,
+      "folate": 25,
+      "sodium": 3
+    }
+  },
+  {
+    "id": "mango",
+    "name": "Mango, raw",
+    "category": "produce",
+    "tags": [
+      "fruit"
+    ],
+    "servingLabel": "1 cup pieces (165 g)",
+    "servingG": 165,
+    "aip": true,
+    "aipNote": "Fruit is typically allowed in moderation during AIP elimination.",
+    "per100g": {
+      "kcal": 60,
+      "protein": 0.8,
+      "carb": 15.0,
+      "fiber": 1.6,
+      "fat": 0.4,
+      "vitC": 36.4,
+      "vitA": 54,
+      "folate": 43,
+      "potassium": 168,
+      "sodium": 1
+    }
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon, raw",
+    "category": "produce",
+    "tags": [
+      "fruit"
+    ],
+    "servingLabel": "1 fruit (58 g)",
+    "servingG": 58,
+    "aip": true,
+    "aipNote": "Typically allowed during AIP elimination.",
+    "per100g": {
+      "kcal": 29,
+      "protein": 1.1,
+      "carb": 9.3,
+      "fiber": 2.8,
+      "fat": 0.3,
+      "vitC": 53,
+      "potassium": 138,
+      "sodium": 2
+    }
+  },
+  {
+    "id": "water",
+    "name": "Water",
+    "category": "beverages",
+    "tags": [
+      "water"
+    ],
+    "servingLabel": "1 cup (240 g)",
+    "servingG": 240,
+    "aip": true,
+    "aipNote": "Allowed.",
+    "per100g": {}
+  },
+  {
+    "id": "coffee-black",
+    "name": "Coffee, black, unsweetened",
+    "category": "beverages",
+    "tags": [
+      "coffee"
+    ],
+    "servingLabel": "1 cup (240 g)",
+    "servingG": 240,
+    "aip": false,
+    "aipNote": "Coffee is typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 1,
+      "potassium": 116,
+      "sodium": 5,
+      "magnesium": 7
+    }
+  },
+  {
+    "id": "green-tea",
+    "name": "Green tea, unsweetened",
+    "category": "beverages",
+    "tags": [
+      "tea"
+    ],
+    "servingLabel": "1 cup (240 g)",
+    "servingG": 240,
+    "aip": true,
+    "aipNote": "Unsweetened tea is often allowed; protocols vary. Logged as typically allowed here.",
+    "per100g": {
+      "kcal": 1,
+      "potassium": 19
+    }
+  },
+  {
+    "id": "orange-juice",
+    "name": "Orange juice, unsweetened",
+    "category": "beverages",
+    "tags": [
+      "fruit",
+      "sugary-drink"
+    ],
+    "servingLabel": "1 cup (248 g)",
+    "servingG": 248,
+    "aip": false,
+    "aipNote": "Fruit juice is often limited on elimination protocols and is not counted as a whole-fruit Mediterranean serving.",
+    "per100g": {
+      "kcal": 45,
+      "protein": 0.7,
+      "carb": 10.4,
+      "fiber": 0.2,
+      "vitC": 50,
+      "folate": 30,
+      "potassium": 200
+    }
+  },
+  {
+    "id": "cola",
+    "name": "Cola-type soda",
+    "category": "beverages",
+    "tags": [
+      "sugary-drink",
+      "ultra-processed",
+      "sweet"
+    ],
+    "servingLabel": "1 can (355 g)",
+    "servingG": 355,
+    "aip": false,
+    "aipNote": "Sugary drinks are typically removed during AIP elimination and count against Mediterranean-pattern scoring.",
+    "per100g": {
+      "kcal": 42,
+      "carb": 10.6,
+      "addedSugar": 10.6,
+      "sodium": 4
+    }
+  },
+  {
+    "id": "red-wine",
+    "name": "Red wine",
+    "category": "beverages",
+    "tags": [
+      "alcohol",
+      "mediterranean"
+    ],
+    "servingLabel": "5 oz (147 g)",
+    "servingG": 147,
+    "aip": false,
+    "aipNote": "Alcohol is typically removed during AIP elimination. MEDAS awards a point only for habitual moderate wine; this app never encourages starting alcohol.",
+    "per100g": {
+      "kcal": 85,
+      "carb": 2.6,
+      "potassium": 127
+    }
+  },
+  {
+    "id": "oat-milk",
+    "name": "Oat milk, unsweetened, fortified",
+    "category": "beverages",
+    "tags": [
+      "grain",
+      "ultra-processed"
+    ],
+    "servingLabel": "1 cup (240 g)",
+    "servingG": 240,
+    "aip": false,
+    "aipNote": "Grain-based milks are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 48,
+      "protein": 0.8,
+      "carb": 9.0,
+      "fiber": 0.8,
+      "fat": 1.5,
+      "calcium": 125,
+      "vitD": 1.5,
+      "sodium": 100,
+      "iron": 0.4
+    }
+  },
+  {
+    "id": "dark-chocolate",
+    "name": "Dark chocolate, 70\u201385% cacao",
+    "category": "sweets",
+    "tags": [
+      "sweet",
+      "cacao"
+    ],
+    "servingLabel": "1 oz (28 g)",
+    "servingG": 28,
+    "aip": false,
+    "aipNote": "Chocolate and added sugars are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 598,
+      "protein": 7.8,
+      "carb": 45.9,
+      "fiber": 10.9,
+      "fat": 42.6,
+      "satFat": 24.5,
+      "iron": 11.9,
+      "magnesium": 228,
+      "zinc": 3.3,
+      "potassium": 715,
+      "calcium": 73,
+      "sodium": 20,
+      "addedSugar": 24
+    }
+  },
+  {
+    "id": "cookie-chip",
+    "name": "Chocolate-chip cookie",
+    "category": "sweets",
+    "tags": [
+      "sweet",
+      "ultra-processed"
+    ],
+    "servingLabel": "1 cookie (16 g)",
+    "servingG": 16,
+    "aip": false,
+    "aipNote": "Sweets are typically removed during AIP elimination and count against Mediterranean-pattern scoring.",
+    "per100g": {
+      "kcal": 488,
+      "protein": 5.4,
+      "carb": 66,
+      "fiber": 2.1,
+      "fat": 24,
+      "satFat": 8,
+      "addedSugar": 36,
+      "sodium": 311,
+      "iron": 2.0
+    }
+  },
+  {
+    "id": "ice-cream",
+    "name": "Vanilla ice cream",
+    "category": "sweets",
+    "tags": [
+      "sweet",
+      "dairy"
+    ],
+    "servingLabel": "2/3 cup (88 g)",
+    "servingG": 88,
+    "aip": false,
+    "aipNote": "Dairy desserts are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 207,
+      "protein": 3.5,
+      "carb": 24,
+      "fat": 11,
+      "satFat": 6.8,
+      "addedSugar": 21,
+      "calcium": 128,
+      "sodium": 80,
+      "vitA": 118
+    }
+  },
+  {
+    "id": "honey",
+    "name": "Honey",
+    "category": "sweets",
+    "tags": [
+      "sweet"
+    ],
+    "servingLabel": "1 tbsp (21 g)",
+    "servingG": 21,
+    "aip": false,
+    "aipNote": "Added sugars, including honey, are typically removed during strict AIP elimination.",
+    "per100g": {
+      "kcal": 304,
+      "carb": 82.4,
+      "addedSugar": 82.4,
+      "sodium": 4
+    }
+  },
+  {
+    "id": "maple",
+    "name": "Maple syrup",
+    "category": "sweets",
+    "tags": [
+      "sweet"
+    ],
+    "servingLabel": "1 tbsp (20 g)",
+    "servingG": 20,
+    "aip": false,
+    "aipNote": "Added sugars are typically removed during strict AIP elimination.",
+    "per100g": {
+      "kcal": 260,
+      "carb": 67,
+      "addedSugar": 60,
+      "calcium": 102,
+      "potassium": 212,
+      "sodium": 12
+    }
+  },
+  {
+    "id": "sauerkraut",
+    "name": "Sauerkraut",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "fermented"
+    ],
+    "servingLabel": "1/2 cup (118 g)",
+    "servingG": 118,
+    "aip": true,
+    "aipNote": "Fermented cabbage is typically allowed during AIP elimination; watch the sodium.",
+    "per100g": {
+      "kcal": 19,
+      "protein": 0.9,
+      "carb": 4.3,
+      "fiber": 2.9,
+      "fat": 0.1,
+      "sodium": 661,
+      "vitC": 15,
+      "potassium": 170
+    }
+  },
+  {
+    "id": "kimchi",
+    "name": "Kimchi",
+    "category": "produce",
+    "tags": [
+      "vegetable",
+      "fermented",
+      "nightshade"
+    ],
+    "servingLabel": "1/2 cup (75 g)",
+    "servingG": 75,
+    "aip": false,
+    "aipNote": "Many kimchi recipes include chili pepper (a nightshade) and are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 15,
+      "protein": 1.1,
+      "carb": 2.4,
+      "fiber": 1.6,
+      "fat": 0.5,
+      "sodium": 498,
+      "vitC": 11,
+      "vitA": 33,
+      "potassium": 151
+    }
+  },
+  {
+    "id": "nutritional-yeast",
+    "name": "Nutritional yeast, fortified",
+    "category": "protein",
+    "tags": [
+      "fortified"
+    ],
+    "servingLabel": "2 tbsp (10 g)",
+    "servingG": 10,
+    "aip": false,
+    "aipNote": "Not part of classical AIP elimination; included because some people use fortified yeast as a B12 source.",
+    "per100g": {
+      "kcal": 325,
+      "protein": 50,
+      "carb": 36,
+      "fiber": 27,
+      "fat": 4,
+      "b12": 40,
+      "folate": 400,
+      "zinc": 5,
+      "iron": 2,
+      "sodium": 230
+    }
+  },
+  {
+    "id": "whey-protein",
+    "name": "Whey protein powder, unsweetened",
+    "category": "protein",
+    "tags": [
+      "dairy",
+      "supplement"
+    ],
+    "servingLabel": "1 scoop (30 g)",
+    "servingG": 30,
+    "aip": false,
+    "aipNote": "Dairy-based supplements are typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 400,
+      "protein": 80,
+      "carb": 8,
+      "fat": 4,
+      "calcium": 400,
+      "sodium": 200,
+      "b12": 1.0
+    }
+  },
+  {
+    "id": "vitd-supplement",
+    "name": "Vitamin D3 supplement, 2000 IU",
+    "category": "supplements",
+    "tags": [
+      "supplement",
+      "vitd"
+    ],
+    "servingLabel": "1 tablet (1 g)",
+    "servingG": 1,
+    "aip": true,
+    "aipNote": "Supplements are logged separately from food. The VITAL trial used 2000 IU vitamin D3 daily (Hahn et al., BMJ 2022). This is not a recommendation to start a supplement.",
+    "per100g": {
+      "vitD": 5000
+    }
+  },
+  {
+    "id": "omega3-supplement",
+    "name": "Fish-oil supplement (1 g oil; about 460 mg EPA + 380 mg DHA)",
+    "category": "supplements",
+    "tags": [
+      "supplement",
+      "omega3"
+    ],
+    "servingLabel": "1 capsule (1 g)",
+    "servingG": 1,
+    "aip": true,
+    "aipNote": "Supplements are logged separately from food. The VITAL trial used 1 g marine omega-3 daily (Hahn et al., BMJ 2022). This is not a recommendation to start a supplement.",
+    "per100g": {
+      "fat": 100,
+      "epa": 46.0,
+      "dha": 38.0
+    }
+  },
+  {
+    "id": "pepperoni-pizza",
+    "name": "Pepperoni pizza, 1 slice",
+    "category": "prepared",
+    "tags": [
+      "ultra-processed",
+      "processed-meat",
+      "nightshade",
+      "grain",
+      "dairy",
+      "red-meat"
+    ],
+    "servingLabel": "1 slice (107 g)",
+    "servingG": 107,
+    "aip": false,
+    "aipNote": "A mixed ultra-processed food typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 276,
+      "protein": 12.2,
+      "carb": 30,
+      "fiber": 2.2,
+      "fat": 11.5,
+      "satFat": 4.6,
+      "sodium": 640,
+      "calcium": 180,
+      "iron": 2.0,
+      "addedSugar": 3
+    }
+  },
+  {
+    "id": "fast-burger",
+    "name": "Fast-food cheeseburger",
+    "category": "prepared",
+    "tags": [
+      "ultra-processed",
+      "processed-meat",
+      "red-meat",
+      "grain",
+      "dairy"
+    ],
+    "servingLabel": "1 burger (155 g)",
+    "servingG": 155,
+    "aip": false,
+    "aipNote": "A mixed ultra-processed food typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 266,
+      "protein": 13.5,
+      "carb": 24,
+      "fiber": 1.3,
+      "fat": 13,
+      "satFat": 6,
+      "sodium": 510,
+      "iron": 2.5,
+      "calcium": 120,
+      "addedSugar": 4
+    }
+  },
+  {
+    "id": "french-fries",
+    "name": "French fries, fast food",
+    "category": "prepared",
+    "tags": [
+      "ultra-processed",
+      "nightshade"
+    ],
+    "servingLabel": "medium serving (117 g)",
+    "servingG": 117,
+    "aip": false,
+    "aipNote": "Fried nightshade potatoes, typically removed during AIP elimination.",
+    "per100g": {
+      "kcal": 312,
+      "protein": 3.4,
+      "carb": 41,
+      "fiber": 3.8,
+      "fat": 15,
+      "satFat": 2.3,
+      "sodium": 210,
+      "potassium": 579
+    }
+  }
+]

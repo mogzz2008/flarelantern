@@ -1,0 +1,22 @@
+{
+  "name": "flarelantern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flarelantern: a privacy-first digital health companion that helps people living with autoimmune disease see the pattern between meals, nutrients, and flares. NIH NOURISH Autoimmunity Digital Health Challenge Phase 1 prototype.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "lint": "eslint . --max-warnings=0",
+    "serve": "node scripts/serve.mjs",
+    "qa:browser": "node scripts/qa-browser.mjs",
+    "check": "npm run lint && npm test && npm run qa:browser",
+    "video": "node video/build.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "puppeteer-core": "^24.43.1"
+  }
+}
